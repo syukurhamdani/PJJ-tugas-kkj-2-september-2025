@@ -1,0 +1,61 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  padding: 20px;
+}
+
+h1 {
+    display: flex;
+    justify-content: center;
+}
+.container {
+    padding: 10px;
+    margin-top: 20px;
+    background-color: cyan;
+    border: none;
+}
+
+.contoh  {
+    background-color:white;
+    color: #333;
+    border: none;
+    margin: 5px;
+    padding: 10px;
+}
+
+.block {
+  display: block;
+  background-color: rgb(188, 26, 26);
+
+}
+.inline {
+  display: inline;
+  background-color: rgb(185, 215, 36);
+}
+
+
+
+.inline-block {
+  display: inline-block;
+  width: 100px;
+  text-align: center;
+  background-color: rgb(15, 220, 15);
+}
+
+.flex {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgb(10, 29, 198);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(20px);
+  background-color: rgb(222, 18, 194);
+}
+
+
+.none {
+  display: none;
+}

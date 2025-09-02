@@ -1,0 +1,14 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+.overflow-demo {
+  width: 300px;
+  height: 100px;
+  padding: 10px;
+  border: 2px solid #333;
+    overflow: auto;
+ 
+  background-color: #f0f0f0;
+}

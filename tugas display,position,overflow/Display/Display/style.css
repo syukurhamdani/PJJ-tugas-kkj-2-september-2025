@@ -1,0 +1,18 @@
+div {
+    background: aqua;
+    width: 200px;
+    height: 200px;
+}
+
+span {
+    background: greenyellow;
+    width: 200px;
+    height: 200px;
+    display: inline;
+}
+
+.container {
+    /* display: grid; */
+    display: flex;
+    gap: 1rem;
+}
